@@ -1,4 +1,4 @@
-                            ** Continuous Integration and Continuous Delivery for Machine Learning**
+                                  **Continuous Integration and Continuous Delivery for Machine Learning**
 
 **1. What is CI/CD?**
 
@@ -8,7 +8,14 @@ _**Continuous Delivery**_ is the ability to get changes of all types — includi
 
 The key test is that a _business sponsor could request that the current development version of the software can be deployed into production at a moment's notice_ - and nobody would bat an eyelid, let alone panic.
 
-**2. How are Machine Learning Applications different from usual Software Applications?**
+2. How does CI/CD workflow for traditional software compare to ML embedded software?
+Traditional Software Application Workflow
+![](https://github.com/vivekkr12/codeday-ml-ci-cd/blob/master/images/SDLC.PNG)
+
+Machine Learning Application Workflow
+![](https://github.com/vivekkr12/codeday-ml-ci-cd/blob/master/images/MLLC.png)
+
+**3. How are Machine Learning Applications different from usual Software Applications?**
  
 The process for developing, deploying, and continuously improving ML applications is much more complex compared to traditional software, such as a web service or a mobile application. Since ML Applications are subject to change in three axes: the code itself, the model, and the data. Their behavior is often complex and hard to predict, and they are harder to test, harder to explain, and harder to improve.
 Besides the code, changes to ML models and the data used to train them are another type of change that needs to be managed and baked into the software delivery process
