@@ -1,6 +1,7 @@
                               **Continuous Integration and Continuous Delivery for Machine Learning**
 
 1. What is CI/CD?
+
 _**Continuous Integration** _is a software development practice where members of a team integrate their work frequently, usually each person integrates at least daily - leading to multiple integrations per day. Each integration is verified by an automated build (including test) to detect integration errors as quickly as possible. This approach leads to significantly reduced integration problems and allows a team to develop cohesive software more rapidly
 
 _**Continuous Delivery**_ is the ability to get changes of all types — including new features, configuration changes, bug fixes, and experiments — into production, or into the hands of users, safely and quickly in a sustainable way". -- Jez Humble and Dave Farley
@@ -9,4 +10,4 @@ The key test is that a _business sponsor could request that the current developm
 
 2. How are Machine Learning Applications different from usual Software Applications?
  
-The process for developing, deploying, and continuously improving ML applications is much more complex compared traditional software, such as a web service or a mobile application. Since ML Applications are subject to change in three axis: the code itself, the model, and the data. Their behaviour is often complex and hard to predict, and they are harder to test, harder to explain, and harder to improve
+The process for developing, deploying, and continuously improving ML applications is much more complex compared to traditional software, such as a web service or a mobile application. Since ML Applications are subject to change in three axes: the code itself, the model, and the data. Their behavior is often complex and hard to predict, and they are harder to test, harder to explain, and harder to improve
