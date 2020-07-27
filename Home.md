@@ -1,4 +1,4 @@
-                             ** Continuous Integration and Continuous Delivery for Machine Learning**
+                             **Continuous Integration and Continuous Delivery for Machine Learning**
 
 **1. What is CI/CD?**
 
