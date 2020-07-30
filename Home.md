@@ -5,8 +5,8 @@ In the pre-agile era, software teams worked on projects/features for months with
 * Integrating months of work by multiple teams lead to a large number of merge conflicts
 * multiple features developed by different teams might not be compatible with each other and this fact remains unknown until the very end
 
-**2. What is CI/CD?**
-
+### 2. What do we need to solve these problems?
+* We need to ensure whatever we are integrating is bug-free and works with the existing codebase.
 _**Continuous Integration**_ is a software development practice where members of a team integrate their work frequently, usually, each person integrates at least daily - leading to multiple integrations per day. Each integration is verified by an automated build (including test) to detect integration errors as quickly as possible. This approach leads to significantly reduced integration problems and allows a team to develop cohesive software more rapidly
 
 _**Continuous Delivery**_ is the ability to get changes of all types — including new features, configuration changes, bug fixes, and experiments — into production, or into the hands of users, safely and quickly in a sustainable way". -- Jez Humble and Dave Farley
