@@ -21,8 +21,6 @@ Traditional Software Application Workflow
 Machine Learning Application Workflow
 ![](https://github.com/vivekkr12/codeday-ml-ci-cd/blob/master/images/MLLC.png)
 
-**3. How are Machine Learning Applications different from usual Software Applications?**
- 
 The process for developing, deploying, and continuously improving ML applications is much 
 more complex compared to traditional software, such as a web service or a mobile application. 
 Since ML Applications are subject to change in three axes: the code itself, the model, 
